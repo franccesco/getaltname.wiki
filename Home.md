@@ -16,6 +16,8 @@ It offers more features such as Nmap integration so you can pass a XML output di
 
 It also integrates with the website https://crt.sh/ and it requests more certificates from this site and starts analyzing the certificate information. You can also match the domain name so you don't get examplepage.eu when your scope attack is example.com.
 
+It also strips wildcards like `*` and dots like `.example.com` so you have a more clean output.
+
 But why?
 --------
 It allows you to gather more information about hidden and misconfigured services under the same domain. For example if you check in example.com (obviously just an example) then you can find out about a subdomain called ftp.example.com or vulnerableservice.example.com and it will give you more attack vectors for you without being so noisy.
