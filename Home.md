@@ -8,6 +8,14 @@ First it connects to a target to the port 443 by default but it can be any port 
 
 After it finds the certificate, it filters the entries to find subdomain names and optionally only subdomains ending in the same domain (flag `-m`).
 
+It basically automates the process that you can do all by yourself [with a few clicks](https://gfycat.com/AnotherDizzyDodobird).
+
+If I can do it by myself then why use your tool?
+-------------------------------------------------
+It offers more features such as Nmap integration so you can pass a XML output directly instead of a host and it will analyze all of the HTTPS services found. Also output to a file text, JSON file and even your clipboard so you can paste your hosts right in the terminal and feel like a ninja.
+
+It also integrates with the website https://crt.sh/ and it requests more certificates from this site and starts analyzing the certificate information. You can also match the domain name so you don't get examplepage.eu when your scope attack is example.com.
+
 But why?
 --------
 It allows you to gather more information about hidden and misconfigured services under the same domain. For example if you check in example.com (obviously just an example) then you can find out about a subdomain called ftp.example.com or vulnerableservice.example.com and it will give you more attack vectors for you without being so noisy.
