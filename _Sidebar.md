@@ -1,2 +1,2 @@
-[Home](https://github.com/franccesco/getaltname/wiki)
-[Usage](#)
+* [Home](https://github.com/franccesco/getaltname/wiki)
+* [Usage](#)
